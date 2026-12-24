@@ -1,0 +1,71 @@
+name: Add a link
+description: Add a link to the saved links page (only the repo owner's submissions are added)
+title: "Add link"
+labels: ["add-link"]
+body:
+  - type: input
+    id: note
+    attributes:
+      label: My note
+      description: A few words so you remember why you saved it
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Must start with https://
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: cat
+    attributes:
+      label: Category
+      options:
+        - 3D printing, CAD and fabrication
+        - Engineering rules of thumb
+        - Robotics, scanning and electronics
+        - Blender
+        - Illustrator, After Effects and graphic design
+        - Fonts, ornament and image archives
+        - Generative code and maps
+        - Golden ratio and proportion
+        - TouchDesigner
+        - Materials and finishes
+        - Shop and workbench
+        - Puppets and animation
+        - AI and coding tools
+        - UI component kits
+        - Footage and video
+        - Games and events
+        - D&D
+        - New category (type it below)
+    validations:
+      required: true
+  - type: input
+    id: newcat
+    attributes:
+      label: New category name
+      description: Only if you picked "New category" above
+  - type: input
+    id: what
+    attributes:
+      label: What it is
+      description: One line, optional
+  - type: dropdown
+    id: st
+    attributes:
+      label: Status
+      options:
+        - Live source
+        - Reel is the source
+        - "Gated: comment or bio link"
+        - Partly checked
+    validations:
+      required: true
+  - type: input
+    id: extra
+    attributes:
+      label: Extra links
+      description: Optional, e.g. repo https://...

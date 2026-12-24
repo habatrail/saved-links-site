@@ -1,0 +1,983 @@
+[
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "half tone 3d printing",
+  "url": "https://youtu.be/0Cv7SD7GA8w",
+  "extra": "",
+  "what": "\"Full Color Halftone 3D Printing! Tutorial\" by meditat (bio link); Blender files linked from the video",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "bob smith industries super glue for 3d prints",
+  "url": "https://www.instagram.com/magenta.cos/reel/DZTTf6YJnn2/",
+  "extra": "",
+  "what": "Bob Smith Industries CA glue recommended for PLA; rigid bond, not for flexible filament",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "Tpu glue solution",
+  "url": "https://www.instagram.com/casefprops/reel/DeKLEaTgFfO/",
+  "extra": "",
+  "what": "PVC cement solvent weld bonds 95A TPU, PETG and EVA foam where contact cement failed",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "Wall thickness for 3d printing",
+  "url": "https://manual.slic3r.org/advanced/flow-math",
+  "extra": "",
+  "what": "Wall thickness vs extrusion width; Slic3r flow math page linked in the comments",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "Heat set insert specs for 3d printed parts",
+  "url": "https://www.instagram.com/kaisynlabs/reel/DeerpKQTrwb/",
+  "extra": "",
+  "what": "Boss design for heat-set inserts: bore +0.2 mm to offset undersized printed holes, plus depth rules",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "Non planer 3d slicer",
+  "url": "https://unlayered3d.com/",
+  "extra": "",
+  "what": "Unlayered Slicer, an Orca/Prusa/Bambu fork for nonplanar and multi-planar printing",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "stamp roller generator",
+  "url": "https://gigaprint.app",
+  "extra": "",
+  "what": "Scalable, customizable stamp roller generator by @clarkprints",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "Fusion 360 trick for precise edge sketching on cones",
+  "url": "https://www.instagram.com/print_works_creations/reel/DdMCPZkxwBE/",
+  "extra": "",
+  "what": "Fusion 360 Intersect tool",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "Blender cad",
+  "url": "https://superprofile.bio/lf/6ac41a1aaf54630013f8d002",
+  "extra": "",
+  "what": "\"Blender Setup for 3D Printing\" preset by @ryuxrstudio, free for your email",
+  "raw": "live (free with email)",
+  "st": "live"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "SolidCraft open source CAD",
+  "url": "https://solidcraft.io/",
+  "extra": "repo https://github.com/tangency-labs/solidcraft",
+  "what": "Open-source CAD",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "STL Buddy hinged box maker",
+  "url": "https://stlbuddy.com/hinged-box-maker",
+  "extra": "",
+  "what": "Parametric hinged box STL generator",
+  "raw": "live (paid tiers)",
+  "st": "live"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "Biddy Blast 3D files (Skullforge)",
+  "url": "https://www.patreon.com/skullforgestudios/posts/scrib-doon-172253549",
+  "extra": "",
+  "what": "Printable model files from Skullforge Studios",
+  "raw": "live, paid (Apprentice tier+)",
+  "st": "live"
+ },
+ {
+  "cat": "3D printing, CAD and fabrication",
+  "note": "Dimensions.com",
+  "url": "https://www.dimensions.com/",
+  "extra": "",
+  "what": "Reference database of dimensioned drawings of everyday objects, furniture, people and spaces, with scaled 2D drawings and 3D models to download; updated daily, some downloads need a Dimensions Pro account",
+  "raw": "live (free + Pro tier)",
+  "st": "live"
+ },
+ {
+  "cat": "Engineering rules of thumb",
+  "note": "Tolerance stack up failure mode rss 2 then root",
+  "url": "https://www.instagram.com/kporter_stuff/reel/DePJ3iZRO2-/",
+  "extra": "",
+  "what": "Worst case vs RSS tolerance stack-up; real fix is a shorter chain, not tighter tolerances",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Engineering rules of thumb",
+  "note": "Edge radius rule of thumb",
+  "url": "https://www.instagram.com/design_.ed/reel/Dee9j8DMLWC/",
+  "extra": "",
+  "what": "Product design edge radius hack",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Engineering rules of thumb",
+  "note": "dead front displays",
+  "url": "https://www.instagram.com/mk_ii_studio/reel/Dephnkxzuey/",
+  "extra": "",
+  "what": "Hidden-until-lit displays (laser-drilled micro holes, Misfit Shine, MacBook)",
+  "raw": "reel only (more via bio)",
+  "st": "reel"
+ },
+ {
+  "cat": "Engineering rules of thumb",
+  "note": "507 mechanical movements",
+  "url": "https://507movements.com/",
+  "extra": "",
+  "what": "Henry T. Brown's 1868 catalog of gears, linkages and cams online, many animated so you can see how each one moves; the 1868 book is public domain, but the site's animations are copyrighted, so do not reuse them",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Robotics, scanning and electronics",
+  "note": "DIY 3d scanner",
+  "url": "https://github.com/RawMechatronicsOrg/Orbiter",
+  "extra": "",
+  "what": "Orbiter, open-source pan-tilt photogrammetry rig by Raw Mechatronics (org also has EasyScanner laser line scanner)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Robotics, scanning and electronics",
+  "note": "String based room scale robot with training",
+  "url": "https://neufangled.com/",
+  "extra": "",
+  "what": "Neufangled cable-driven parallel robots (CDPR) for household work",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Robotics, scanning and electronics",
+  "note": "cable driven robot",
+  "url": "https://neufangled.com/stringman",
+  "extra": "",
+  "what": "Stringman, Neufangled's room-scale cable robot",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Robotics, scanning and electronics",
+  "note": "Jack a blue robot with tablet",
+  "url": "https://www.instagram.com/badnerbadner/reel/DexNmuSS-1e/",
+  "extra": "",
+  "what": "A Mabu medical companion robot (tablet face) bought secondhand",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Robotics, scanning and electronics",
+  "note": "35$ diy reader",
+  "url": "https://www.youtube.com/watch?v=BBv7Ryx4BU8",
+  "extra": "",
+  "what": "\"How to Build Your Own E-Reader (Free Guide)\", long-form build tutorial by Allan Binder (@_stition), sent after commenting \"panel\"",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Robotics, scanning and electronics",
+  "note": "AliExpress mini slip rings",
+  "url": "https://www.aliexpress.com/item/3256806705937474.html",
+  "extra": "",
+  "what": "Miniature slip rings for rotating joints",
+  "raw": "redirect works, listing not verified",
+  "st": "other"
+ },
+ {
+  "cat": "Robotics, scanning and electronics",
+  "note": "Phil's Lab 2-layer PCB tips",
+  "url": "https://www.youtube.com/watch?v=M6_an34wQJk",
+  "extra": "",
+  "what": "2-Layer PCB Design Tips, Phil's Lab #137 (refs: github.com/pms67, EEVblog #1176)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Blender",
+  "note": "blender particle system on a path",
+  "url": "https://www.instagram.com/falco3dr/reel/DYo1ytkz2wt/",
+  "extra": "",
+  "what": "Particles following curves with geometry nodes",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Blender",
+  "note": "3d ornaments blender",
+  "url": "https://www.instagram.com/maikehuster3/reel/DZXmEzjoz9R/",
+  "extra": "",
+  "what": "Ornaments in Blender the easy way (cosplay)",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Blender",
+  "note": "matrix effect blender",
+  "url": "https://www.instagram.com/nmorigin/reel/DbIuRRFh443/",
+  "extra": "",
+  "what": "Sparking matrix effect, geometry nodes and shader VFX",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Blender",
+  "note": "text transition via geometry nodes",
+  "url": "https://www.instagram.com/plugin3d/reel/DcY2RD5PrQn/",
+  "extra": "",
+  "what": "Geo nodes text transition; commenting \"Geo Nodes\" sent no link",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Blender",
+  "note": "Crazy refraction patterns in blender geo nodes",
+  "url": "https://www.instagram.com/cartesian_caramel/reel/DfFixHFBldf/",
+  "extra": "",
+  "what": "Butterfly specter shader tutorial",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Blender",
+  "note": "bump map from 4 scans",
+  "url": "https://www.reddit.com/r/photogrammetry/comments/1uvm3rq/i_created_an_open_source_software_that_lets_you/",
+  "extra": "",
+  "what": "Creator's r/photogrammetry post on the open-source 4-scan PBR texture tool (sent after commenting \"TEXTURE\")",
+  "raw": "live (Reddit blocks automated reading; repo link not pulled out)",
+  "st": "live"
+ },
+ {
+  "cat": "Blender",
+  "note": "Poly Haven",
+  "url": "https://polyhaven.com/",
+  "extra": "license https://polyhaven.com/license",
+  "what": "Free HDRIs, textures and 3D models, all CC0: commercial use and redistribution allowed, no credit required; Blender add-on available",
+  "raw": "live (CC0)",
+  "st": "live"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "illustrator txt trick for enclosed text",
+  "url": "https://www.instagram.com/heyadamdesign/reel/DXEQVqhjCCh/",
+  "extra": "",
+  "what": "Custom width profiles on type to build a tight badge shape",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "cyber goth linked rings",
+  "url": "https://www.instagram.com/e_hos.122/reel/DaJaiw6SyXl/",
+  "extra": "",
+  "what": "Korean poster effect tip (caption in Korean, no tool named)",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "blob morph illustrator",
+  "url": "https://www.instagram.com/mmusestudio/reel/Dap6HU2Mm1m/",
+  "extra": "",
+  "what": "Morphing blob Illustrator hack",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "Goopy circles in illustrator",
+  "url": "https://www.instagram.com/selinncreates/reel/DfHeZNIITa7/",
+  "extra": "",
+  "what": "Illustrator Blob Effect for fluid connections between shapes",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "corner fixing and vector clean up tips",
+  "url": "https://www.instagram.com/barnardco/reel/Ddaho46y1Ww/",
+  "extra": "",
+  "what": "Restoring live corner handles in Illustrator; creator's site designerrrs.com",
+  "raw": "reel only (site blocks bots)",
+  "st": "reel"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "Adobe illustrator object follows path without stretching and warps",
+  "url": "https://www.instagram.com/barnardco/reel/Dd8Ltcmyrem/",
+  "extra": "",
+  "what": "Art brush with Stretch Between Guides",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "folding zine templates",
+  "url": "https://wuthipoldesigns.bigcartel.com/products",
+  "extra": "",
+  "what": "Wuthipol Designs shop: Zine Dummy printable PDF templates and physical kits",
+  "raw": "live (paid)",
+  "st": "live"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "common effects named",
+  "url": "https://www.instagram.com/wxll.hx/reel/DdEjvN9OvjX/",
+  "extra": "",
+  "what": "TD30 day 24: names for common visual aesthetics",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "AE Unmult",
+  "url": "https://www.youtube.com/watch?v=kEt05ns8Wzk",
+  "extra": "",
+  "what": "After Effects: remove black background with Unmult (Creative Dojo)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Illustrator, After Effects and graphic design",
+  "note": "AE puppet pins",
+  "url": "https://www.youtube.com/watch?v=Bpn5GK-X7Wc",
+  "extra": "",
+  "what": "After Effects puppet pins for a looping animation (Boone Loves Video)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "Cool fonts",
+  "url": "https://www.instagram.com/samirairavani.design/reel/DdcaaiRhZ_P/",
+  "extra": "",
+  "what": "Historical and medieval-inspired fonts",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "black letter fonts and medieval fonts",
+  "url": "https://fonts.adobe.com/",
+  "extra": "",
+  "what": "Same creator's follow-up; all the fonts shown are in Adobe Fonts",
+  "raw": "live (names in video)",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "Free fonts",
+  "url": "https://deathoftypography.com/",
+  "extra": "",
+  "what": "Death of Typography, a young Singaporean type collective (pay-what-you-want fonts); sent after commenting \"fonts\"",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "Free use fonts",
+  "url": "https://www.theleagueofmoveabletype.com/",
+  "extra": "",
+  "what": "The League of Moveable Type, open-source fonts free for commercial use",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "ornamental type options and boarders",
+  "url": "https://archive.org/details/bookoftypespecim00barnrich",
+  "extra": "",
+  "what": "Barnhart Bros. & Spindler, Book of Type Specimens No. 9 (1907); second scan at https://archive.org/details/BBSSpecimenNo9_1907 . No book titled \"Ornaments and Borders\" turned up; the BB&S shelf rows below are its ornament and border books",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "BB&S shelf: Vogue Ornaments",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038424837",
+  "extra": "",
+  "what": "Barnhart Bros. & Spindler, Vogue Ornaments (1900), a whole book of only ornaments; free full scan on HathiTrust",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "BB&S shelf: Big Blue Book 1901",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015032029293",
+  "extra": "",
+  "what": "Barnhart's Big Blue Book (1901), type plus borders, ornaments and rule; free full scan on HathiTrust",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "BB&S shelf: Big Blue Book 1897",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mou.010005111498",
+  "extra": "",
+  "what": "Earlier Big Blue Book (1897), \"Borders, ornaments, rule\"; HathiTrust sometimes bounces this link to its home page, retry if so",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "BB&S shelf: Specimens 1883",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433006349223",
+  "extra": "",
+  "what": "Specimens of Printing Types, Borders, Cuts, etc. (1883), early catalog with border and cut sections; free full scan on HathiTrust",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "BB&S shelf: Adstyle family",
+  "url": "https://archive.org/details/adstylefamily00barn",
+  "extra": "",
+  "what": "Adstyle type family specimen (1900), with matching Adstyle borders",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "BB&S shelf: Pony specimen book",
+  "url": "https://search.library.wisc.edu/digital/A6P3YGI37AY6AJ9B",
+  "extra": "",
+  "what": "Pony specimen book, digitized by UW-Madison Libraries",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "BB&S shelf: Luc Devroye on the 1907 book",
+  "url": "https://luc.devroye.org/BBS-1907/",
+  "extra": "",
+  "what": "Type historian's page on the 1907 book, its Vogue Ornaments and Adstyle border series, with a download link",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "BB&S shelf: Catalogue 25-A",
+  "url": "https://www.minotavrosbooks.com/pages/books/013935/barnhart-brothers-spindler/catalogue-25-a-type-faces-border-designs-typecast-ornaments-brass-rule-selective-specimens-of",
+  "extra": "",
+  "what": "Catalogue 25-A: Type Faces, Border Designs, Typecast Ornaments, Brass Rule; a used-book listing only, no scan online",
+  "raw": "other (listing)",
+  "st": "other"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "Biodiversity Heritage Library",
+  "url": "https://www.biodiversitylibrary.org/",
+  "extra": "",
+  "what": "Free archive of natural history books and illustrations",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "Antique Pattern Library",
+  "url": "https://antiquepatternlibrary.org/html/warm/catalog.htm",
+  "extra": "",
+  "what": "Scanned public domain craft and ornament pattern books",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "Studio Ghibli poster collection, Japanese, ultra HD",
+  "url": "https://imgur.com/gallery/studio-ghibli-poster-collection-japanese-ultra-hd-pSZhODM",
+  "extra": "",
+  "what": "Imgur gallery of high-res scans of the Japanese Studio Ghibli film posters; fan upload, posters are copyrighted, so reference and inspiration only",
+  "raw": "not checked (Imgur blocks automated reading)",
+  "st": "other"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "19th century ornament book (tattoo inspiration reel)",
+  "url": "https://archive.org/details/gri_33125008626588",
+  "extra": "companion text: The London Cabinet-Makers' Union Book of Prices (1811) https://archive.org/details/londoncabinetmak00lond",
+  "what": "Designs of Ornaments for Cabinet Furniture, with Prices (London, 1811), printed for the London cabinet makers, plates engraved by J. Archer; free full scan from the Getty Research Institute, public domain",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "USDA fruit archive",
+  "url": "https://search.nal.usda.gov/discovery/collectionDiscovery?vid=01NAL_INST:MAIN&collectionId=81279629860007426",
+  "extra": "bulk downloads https://commons.wikimedia.org/wiki/Category:USDA_Pomological_Watercolors ; easy browsing https://artvee.com/collection/usda-pomological-watercolors/",
+  "what": "USDA Pomological Watercolor Collection: 7,584 fruit and nut watercolors, lithographs and line drawings (1886 to 1942), 3,807 of them apples. U.S. government work, public domain, free for commercial use",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Fonts, ornament and image archives",
+  "note": "WPA poster archive",
+  "url": "https://www.loc.gov/pictures/collection/wpapos/",
+  "extra": "rights page https://www.loc.gov/rr/print/res/217_wpa.html ; LoC blog picks https://blogs.loc.gov/picturethis/2020/12/revisiting-rights-free-wpa-posters-perennial-favorites-on-enduring-themes/",
+  "what": "Library of Congress WPA Poster Collection: 907 silkscreen posters (1936 to 1943), the largest set of the roughly 2,000 known. Every item marked no known restrictions on publication; free high-res TIFF downloads. Credit line: Library of Congress, Prints & Photographs Division, WPA Poster Collection",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "pretty maps GitHub link make graphical map art via code",
+  "url": "https://github.com/marceloprates/prettymaps",
+  "extra": "",
+  "what": "prettymaps Python library (confirmed by the @gittrend.io caption)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "city roads plotter pdf export",
+  "url": "https://anvaka.github.io/city-roads/",
+  "extra": "",
+  "what": "City roads map poster generator (named in the comments)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "Powerful map to vector program",
+  "url": "https://app.appliedcraft.com",
+  "extra": "",
+  "what": "Applied Craft map maker for plotter, Illustrator, Figma, CNC",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "pen plotter ready fish drawing procedurally generated",
+  "url": "https://github.com/LingDong-/fishdraw",
+  "extra": "",
+  "what": "fishdraw, seeded procedural fish drawings in one JS file",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "2d texture synthesis",
+  "url": "https://github.com/EmbarkStudios/texture-synthesis",
+  "extra": "",
+  "what": "Example-based texture synthesis from one photo",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "Pen gpt hand writing model",
+  "url": "https://github.com/greydanus/pengpt",
+  "extra": "",
+  "what": "PenGPT stroke-by-stroke handwriting model; reel also uses InkSight and texttoink.com",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "Code based animation tool",
+  "url": "https://github.com/uilianks/vex",
+  "extra": "",
+  "what": "vex: DSL for 2D vector game art as code, exports SVG/PNG sprites, animations, atlases, with live viewer",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "Pixel art from 3d models",
+  "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
+  "extra": "",
+  "what": "Ink Studio: 3D scenes to pixel art via gaussian splats",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "gausian splats for pixel art",
+  "url": "https://github.com/cobanov/pixelart-gaussiansplat",
+  "extra": "",
+  "what": "pixelart-gaussiansplat: pixel-art gaussian splats in the browser, 3D models converted to retro splats",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "Voronoi Studio",
+  "url": "https://gil336699.github.io/voronoi-studio/",
+  "extra": "repo https://github.com/gil336699/voronoi-studio",
+  "what": "Browser Voronoi pattern generator",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "Growth Studio (differential growth)",
+  "url": "https://gil336699.github.io/growth-studio/",
+  "extra": "repo https://github.com/gil336699/growth-studio",
+  "what": "Browser differential growth generator",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "Aleph geospatial data downloader",
+  "url": "https://github.com/Belluxx/Aleph",
+  "extra": "",
+  "what": "Python tool (no API keys) that grabs satellite imagery, elevation, buildings, Street View and textured 3D models for a drawn area or point, with a local map dashboard; uses undocumented APIs, may break",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Generative code and maps",
+  "note": "cool radio visualizer (Carozerra)",
+  "url": "https://github.com/youxufkhan/carozerra",
+  "extra": "web player https://carozerra.yousufkhan.uk/ ; reel https://www.instagram.com/reel/DgwHjLhzo4c/",
+  "what": "Decodes old Pioneer OEL car-stereo .lkd animations (gzip + TAR + BMP) with the blue glow restored; browser player with 83 clips and GIF/WebM export, plus Python CLI, Linux PyQt6 desktop widget and Android head-unit app",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Golden ratio and proportion",
+  "note": "golden ratio and aesthetic furniture design",
+  "url": "https://www.instagram.com/reel/DhED0MMuiEL/",
+  "extra": "",
+  "what": "Reel on using the golden ratio (phi, about 1.618) to proportion furniture",
+  "raw": "reel only (Instagram blocks automated reading)",
+  "st": "reel"
+ },
+ {
+  "cat": "Golden ratio and proportion",
+  "note": "Fine Woodworking: A Guide to Good Design",
+  "url": "https://www.finewoodworking.com/2008/03/08/a-guide-to-good-design",
+  "extra": "PDF https://www.finewoodworking.com/ProjectsAndDesign/ProjectsAndDesignPDF.aspx?id=2895",
+  "what": "Graham Blackburn's primer on golden rectangles for overall furniture dimensions and inner parts (drawers, doors, rails)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Golden ratio and proportion",
+  "note": "Makers on whether they really use phi",
+  "url": "https://www.finewoodworking.com/forum/the-golden-ratio-2",
+  "extra": "",
+  "what": "Fine Woodworking forum thread; a useful counterpoint, many makers use simple geometric proportions more often than strict phi",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Golden ratio and proportion",
+  "note": "Phiculator",
+  "url": "https://www.thismanslife.co.uk/archive/v4/phiculator",
+  "extra": "",
+  "what": "Free phi calculator app: type one dimension, get the golden ratio partners",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Golden ratio and proportion",
+  "note": "Golden ratio length splitter",
+  "url": "https://www.calculate.co.nz/golden-ratio-calculator.php",
+  "extra": "",
+  "what": "Splits any total length into long and short golden sections, any unit",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Golden ratio and proportion",
+  "note": "Golden ratio for room layout",
+  "url": "https://www.thosmoser.com/blogs/journal/a-golden-guide-to-interior-design",
+  "extra": "",
+  "what": "Thos. Moser furniture makers' guide: the 60/40 rule for furniture vs open floor, piece sizing and placement",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "TouchDesigner",
+  "note": "color space better gradients",
+  "url": "https://augustgraham.gumroad.com/l/oklch4td",
+  "extra": "",
+  "what": "Oklch Gradients for TouchDesigner, free component by August Graham",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "TouchDesigner",
+  "note": "Cool touch designer tutorial",
+  "url": "https://www.instagram.com/decayingsun/reel/DdEkFeNozaM/",
+  "extra": "",
+  "what": "Speed run using fire sim and frequency modulation components",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "TouchDesigner",
+  "note": "touch designer tutorials",
+  "url": "https://www.instagram.com/nuta.sokol/reel/Det4yUWNPQW/",
+  "extra": "",
+  "what": "TouchDesigner technique",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Materials and finishes",
+  "note": "candy paint process",
+  "url": "https://www.instagram.com/the_ryujin_studio/reel/DYhRfv2B2gg/",
+  "extra": "",
+  "what": "Candy paint finish on Gunpla",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Materials and finishes",
+  "note": "casting material stone like",
+  "url": "https://www.instagram.com/sylvanscreatureclub/reel/DdMZh6so3y5/",
+  "extra": "",
+  "what": "Jesmonite, gypsum plus acrylic polymer casting system",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Materials and finishes",
+  "note": "Coffee based bio material",
+  "url": "https://www.instagram.com/em.gibert/reel/DgKcmmpI8ZO/",
+  "extra": "",
+  "what": "Recipe in caption: 300 ml water, 50 g dried coffee grounds, 1 tsp glycerin, and more",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Materials and finishes",
+  "note": "Bio plastics",
+  "url": "https://www.instagram.com/daifein/reel/DcviKBbxXBT/",
+  "extra": "",
+  "what": "Biomaterial experiment, process \"publishing soon\"",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Shop and workbench",
+  "note": "tool bench design advice",
+  "url": "https://www.instagram.com/bcarbuilds/reel/DctqHNMhFCg/",
+  "extra": "",
+  "what": "Tool storage options, simplest first",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Shop and workbench",
+  "note": "Rolling work bench plans",
+  "url": "https://stan.store/diyjoes",
+  "extra": "",
+  "what": "DIY Joe's store: free workbench plan (3 sizes) by email signup, paid saw-cart and tote plans",
+  "raw": "live (free with email)",
+  "st": "live"
+ },
+ {
+  "cat": "Shop and workbench",
+  "note": "Threaded rod anchor",
+  "url": "https://makerpipe.com",
+  "extra": "",
+  "what": "Maker Pipe EMT conduit connectors",
+  "raw": "live (exact part not named)",
+  "st": "live"
+ },
+ {
+  "cat": "Puppets and animation",
+  "note": "Super detailed pupet resources",
+  "url": "https://www.instagram.com/righteousrobot/reel/Dd9yXoky05S/",
+  "extra": "",
+  "what": "Articulating horse legs for the film \"Knight and the Snail\"",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "AI and coding tools",
+  "note": "agent rules file",
+  "url": "https://github.com/Hudsxn/useful-coding-knowledge/blob/master/important-principles/yagni.md",
+  "extra": "",
+  "what": "YAGNI principle doc from the useful-coding-knowledge repo, the rules file shown in the reel",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "AI and coding tools",
+  "note": "(no note)",
+  "url": "https://github.com/ayghri/i-have-adhd",
+  "extra": "",
+  "what": "Concise-answer Claude skill; creator's writeup at https://duncanboyne.co.uk/how-i-use-claude",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "AI and coding tools",
+  "note": "FreeComputerUse browser agent",
+  "url": "https://github.com/OthmaneBlial/FreeComputerUse",
+  "extra": "site https://othmaneblial.github.io/FreeComputerUse/",
+  "what": "Local Playwright browser agent (MIT): teach a task once, replays it with zero model calls, asks before submitting; works with Claude, OpenAI, DeepSeek and more. Code reviewed Dec 15, 2026: no install scripts, localhost-only server",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "UI component kits",
+  "note": "no slop ui kit",
+  "url": "https://no-slop-ui.dev",
+  "extra": "repo https://github.com/LeoStehlik/no-slop-ui",
+  "what": "Not a component kit: a free frontend design skill for Claude Code and Codex that steers agents away from generic AI-looking UI (keeps filters, puts the answer in view, checks phone layout); site has before/after demos and a review checklist",
+  "raw": "live (free)",
+  "st": "live"
+ },
+ {
+  "cat": "UI component kits",
+  "note": "base UI component kit",
+  "url": "https://base-ui.com",
+  "extra": "repo https://github.com/mui/base-ui",
+  "what": "Unstyled (headless) React components and hooks from the Radix, Material UI and Floating UI teams; accessible dialogs, menus, toasts and more, bring your own CSS. MIT, install @base-ui/react",
+  "raw": "live (free, MIT)",
+  "st": "live"
+ },
+ {
+  "cat": "UI component kits",
+  "note": "shadcn component library",
+  "url": "https://ui.shadcn.com",
+  "extra": "repo https://github.com/shadcn-ui/ui",
+  "what": "Copy-into-your-project React components (Tailwind on headless primitives); you own and edit the code instead of installing a package. Fully free, MIT",
+  "raw": "live (free, MIT)",
+  "st": "live"
+ },
+ {
+  "cat": "UI component kits",
+  "note": "Aceternity UI",
+  "url": "https://ui.aceternity.com/components",
+  "extra": "license https://ui.aceternity.com/licence",
+  "what": "Flashy animated React/Tailwind/Framer Motion effects (spotlights, beams, 3D cards) for landing pages; 100+ free copy-paste components, most blocks and templates paid ($169/yr or $199 lifetime). Free use in your own sites, but no reselling or redistributing the code",
+  "raw": "live (free tier + paid Pro)",
+  "st": "live"
+ },
+ {
+  "cat": "Footage and video",
+  "note": "Destockd",
+  "url": "https://destockd.com/",
+  "extra": "",
+  "what": "Searchable archive of public domain U.S. government film footage, visual search",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Footage and video",
+  "note": "Spelunkr looping old TV",
+  "url": "https://spelunkr.tv/",
+  "extra": "",
+  "what": "Endless stream of old TV clips",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Footage and video",
+  "note": "ocean eddies",
+  "url": "https://www.youtube.com/watch?v=4azkk3Yzykw",
+  "extra": "",
+  "what": "Ocean eddies off Scripps in La Jolla (Trystan Snodgrass)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Games and events",
+  "note": "2d he pokemon red",
+  "url": "https://www.instagram.com/milobytestech/reel/Dbj4EyiMPAK/",
+  "extra": "",
+  "what": "Setup guide for the Pokemon Red 2D-HD Gen1Recomp mod on Steam Deck",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Games and events",
+  "note": "cool design week show",
+  "url": "https://www.instagram.com/sddesignweek/p/DcY3ra6HN7y/",
+  "extra": "",
+  "what": "San Diego Design Week 2026, theme \"Design for Everyone\"",
+  "raw": "reel only",
+  "st": "reel"
+ },
+ {
+  "cat": "Games and events",
+  "note": "Chunkbase seed map",
+  "url": "https://www.chunkbase.com/apps/seed-map",
+  "extra": "",
+  "what": "Minecraft seed map viewer",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "Games and events",
+  "note": "Minecraft dropper short",
+  "url": "https://www.youtube.com/watch?v=A6eB9itgodc",
+  "extra": "",
+  "what": "Bedrock automatic dropper build (ProfePlaysMinecraft)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "D&D",
+  "note": "Goblin Boss",
+  "url": "https://www.aidedd.org/dnd/monstres.php?vo=goblin-boss",
+  "extra": "",
+  "what": "Goblin Boss stat block (AideDD)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "D&D",
+  "note": "Dracolich",
+  "url": "https://5e.tools/bestiary/dracolich-xmm.html",
+  "extra": "",
+  "what": "Dracolich stat block, 2024 Monster Manual (5etools)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "D&D",
+  "note": "Draconic Tyrant Reborn",
+  "url": "https://www.dndbeyond.com/monsters/16782-ancient-red-dragon",
+  "extra": "",
+  "what": "Ancient Red Dragon stat block (D&D Beyond)",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "D&D",
+  "note": "Faerun",
+  "url": "https://www.worldanvil.com/w/the-forgotten-realms-kostadis/map/0825a2de-e5b3-4fa6-9a89-51b2d767ddd4",
+  "extra": "",
+  "what": "Interactive Faerun map on World Anvil",
+  "raw": "live",
+  "st": "live"
+ },
+ {
+  "cat": "D&D",
+  "note": "UA Ships and Sea",
+  "url": "https://media.wizards.com/2018/dnd/downloads/UA_ShipsSea.pdf",
+  "extra": "",
+  "what": "Unearthed Arcana: Of Ships and the Sea (2018 PDF)",
+  "raw": "live",
+  "st": "live"
+ }
+]
