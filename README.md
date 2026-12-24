@@ -18,4 +18,4 @@ You can also edit `links.json` directly on GitHub.
 
 ## Content rules
 
-No em dashes, no emojis, one-line descriptions. The D&D section stays last.
+No em dashes, no emojis, one-line descriptions. 
