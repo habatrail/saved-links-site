@@ -1,6 +1,8 @@
 # saved-links-site
 Useful links from random reels I find over time.
 
+**[Open the saved links page](https://habatrail.github.io/saved-links-site/)**
+
 A sorted catalog of maker, design and code links, each followed back to the real tool, repo or archive. Styled like an old printer's type specimen book.
 
 ## How it works
